@@ -1,0 +1,8 @@
+CPython 3.11.9, Windows-10-10.0.26300-SP0
+Pairs/dimension: 100,000; repeats: 7; seed: 20261205
+Space  Method         Median, ms             Checksum
+2D     polar              42.022      72680076.307687
+2D     cartesian          18.187      72680076.307687
+3D     chord             111.003      66967177.623915
+3D     arc                98.545      78935323.404669
+3D     cartesian          21.837      66967177.623915

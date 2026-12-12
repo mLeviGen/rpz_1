@@ -1,0 +1,16 @@
+test_canonical_angles_at_singularities (test_models.CoordinateTests.test_canonical_angles_at_singularities) ... ok
+test_immutable_models (test_models.CoordinateTests.test_immutable_models) ... ok
+test_invalid_inputs (test_models.CoordinateTests.test_invalid_inputs) ... ok
+test_known_distances (test_models.CoordinateTests.test_known_distances) ... ok
+test_nearby_points_do_not_collapse_to_zero (test_models.CoordinateTests.test_nearby_points_do_not_collapse_to_zero) ... ok
+test_random_distances_match_cartesian (test_models.CoordinateTests.test_random_distances_match_cartesian) ... ok
+test_roundtrip_cartesian_2d_all_quadrants_and_origin (test_models.CoordinateTests.test_roundtrip_cartesian_2d_all_quadrants_and_origin) ... ok
+test_roundtrip_cartesian_3d_with_poles_and_origin (test_models.CoordinateTests.test_roundtrip_cartesian_3d_with_poles_and_origin) ... ok
+test_roundtrip_polar (test_models.CoordinateTests.test_roundtrip_polar) ... ok
+test_roundtrip_spherical (test_models.CoordinateTests.test_roundtrip_spherical) ... ok
+test_unequal_radii_chord_and_arc_contract (test_models.CoordinateTests.test_unequal_radii_chord_and_arc_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.008s
+
+OK

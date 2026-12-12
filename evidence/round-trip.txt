@@ -1,0 +1,11 @@
+Coordinate models: round-trip demo (angles in radians)
+Acceptance criterion: rel_tol=1e-12, abs_tol=1e-10
+
+2D  (-3, 4) -> (5, 2.21429744) -> (-3, 4)   [PASS]
+2D  (-3, -4) -> (5, -2.21429744) -> (-3, -4)   [PASS]
+2D  (0, 0) -> (0, 0) -> (0, 0)   [PASS]
+3D  (-4, 2, 7) -> (8.30662386, 2.67794504, 0.568515796) -> (-4, 2, 7)   [PASS]
+3D  (0, 0, -3) -> (3, 0, 3.14159265) -> (0, 0, -3)   [PASS]
+3D  (0, 0, 0) -> (0, 0, 0) -> (0, 0, 0)   [PASS]
+
+Round trips passed: 6/6
